@@ -13,7 +13,7 @@ jobs:
     - uses: actions/checkout@v5.1.0
     - uses: actions/setup-node@v4.4.0
       with:
-         node-version: '22.24.0'
+         node-version: '26.15.0'
     - name: use npm
       run: |
        npm install
